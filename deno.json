@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "jsx": "precompile",
+    "jsxImportSource": "hono/jsx"
+  },
+
+  "tasks": {
+    "dev": "deno run -A --watch main.tsx"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "hono": "npm:hono@^4.9.1"
+  }
+}

@@ -1,0 +1,3 @@
+executor: local
+packages:
+- nixpkgs/ddae11e58c0c345bf66efbddbf2192ed0e58f896#deno
